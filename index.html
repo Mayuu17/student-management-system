@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Management System</h1>
+
+    <!-- ===== FORM ===== -->
+    <form id="studentForm">
+
+        <input type="text" id="name" placeholder="Student Name" required>
+
+        <input type="number" id="roll" placeholder="Roll Number" required>
+
+        <select id="branch" required>
+            <option value="">Select Branch</option>
+            <option value="Computer">Computer</option>
+            <option value="IT">IT</option>
+            <option value="Mechanical">Mechanical</option>
+            <option value="Civil">Civil</option>
+        </select>
+
+        <input type="number" id="marks" placeholder="Marks" required>
+
+        <button type="submit">Add Student</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <!-- ===== STUDENT LIST ===== -->
+    <h2>Student List</h2>
+
+    <!-- Center Controls -->
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search by Name or Roll">
+        <br><br>
+        <button id="downloadBtn">Download Student Data</button>
+    </div>
+
+    <!-- ===== TABLE ===== -->
+    <table>
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll</th>
+                <th>Branch</th>
+                <th>Marks</th>
+                <th>Grade</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentList"></tbody>
+
+    </table>
+
+    <!-- ===== JS ===== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
